@@ -3,10 +3,6 @@ Upon launching the game starting script, you will see the below screen:
 
 ![](nameScreen.png)  
   
-
-  
-  
-
 Please provide your name, hostname (or IP address) and then click 'Connect'.  
 Next, the following screen will appear:  
   
@@ -23,16 +19,16 @@ Such fields will be marked in grey as presented below:
  ![](adjacentFieldsBanned.png)  
   
 
-When you have finished deploying your fleet, please click the 'Play' button to start the game.  
+When you are done deploying your fleet, please click the 'Play' button to start the game.  
 However, before you start firing at you opponent's fleet, you will need to wait for him/her to do the same.
 Once the game has been started, you will see the following board: 
 
 ![](gameUnderwayScreen.png)  
   
   
-Here begins the fun part, all you have to do is to fire at your adversary's fleet.  
+Here begins the fun part, all you have to do is  fire at your adversary's fleet.  
 Successful shots will be marked in red.  
-If all of your opponent's ships has been sunk, you will see the appropriate message, as below:  
+If all of your opponent's ships have been sunk, you will see the appropriate message, as below:  
   
 ![](youWonScreen.png)  
   
