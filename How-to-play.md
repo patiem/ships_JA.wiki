@@ -27,7 +27,16 @@ When you have finished deploying your fleet, please click the 'Play' button to s
 However, before you start firing at you opponent's fleet, you will need to wait for him/her to do the same.
 Once the game has been started, you will see the following board: 
 
-![](gameUnderwayScreen.png) 
+![](gameUnderwayScreen.png)  
+  
+  
+Here begins the fun part, all you have to do is to fire at your adversary's fleet.  
+Successful shots will be marked in red.  
+If all of your opponent's ships has been sunk, you will see the appropriate message, as below:  
+  
+![](gameUnderwayScreen.png)  
+  
+  
 
 
 
