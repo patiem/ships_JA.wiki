@@ -23,7 +23,11 @@ Such fields will be marked in grey as presented below:
  ![](adjacentFieldsBanned.png)  
   
 
+When you have finished deploying your fleet, please click the 'Play' button to start the game.  
+However, before you start firing at you opponent's fleet, you will need to wait for him/her to do the same.
+Once the game has been started, you will see the following board: 
 
+![](gameUnderwayScreen.png) 
 
 
 
