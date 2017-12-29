@@ -6,7 +6,4 @@
 4) In case the assessor points to issues in the code, they are fixed prior to merging with the master branch.  
 5) The master branch represents the current working features of the game.
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
-
-
-[[]]
+![](fleetInputScreen.png)
