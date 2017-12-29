@@ -15,10 +15,11 @@ Server - represents the back-end part
   
 Utils - provides tools used by both the client and the server e.g. JSON parser  
         
-It uses the Socket objects as a representation of connection endpoints.  
-The server hinges on the single-thread architecture.  
-Once started, the server starts listening on a fixed port number (5000 per default).  
+It uses Socket objects as a representation of connection endpoints.  
+The game's server hinges on the single-thread architecture.  
+Once started, server starts listening on a fixed port number (5000 per default).  
 When a player initiates a connection, it is automatically added to the player queue which is responsible for switching active players.  
+Players are allowed to deploy their ships by dragging the squares to the desired fields.
 JSON format is used for sending data on the selected fleet from GUI to server. 
 Only the active player is allowed to fire, the other player's board is supposed to go grey until his/her turn comes (not yet fully implemented).  
 The game has a basic state machine implementation used e.g. for sending shot results to the GUI.
