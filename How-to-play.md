@@ -36,6 +36,8 @@ If all of your opponent's ships has been sunk, you will see the appropriate mess
   
 ![](youWonScreen.png)  
   
+Enjoy the game !
+  
   
 
 
