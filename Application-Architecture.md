@@ -9,9 +9,9 @@ It comprises 3 modules:
 - server 
 - utils  
 
-Client - represents the front-end part
-Server - represents the back-end part
-Utils - provides tools used by both the client and the server e.g. JSON parser    
+Client - represents the front-end part  
+Server - represents the back-end part  
+Utils - provides tools used by both the client and the server e.g. JSON parser      
 It uses the Socket objects as a representation of connection endpoints.  
 The server hinges on the single-thread architecture.  
 Once started, the server starts listening on a fixed port number (5000 per default).  
