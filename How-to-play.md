@@ -1,1 +1,3 @@
-Step by step instructions on how to play
+Upon launching the game starting script, you will see the below screen:
+
+![](nameScreen.png)
