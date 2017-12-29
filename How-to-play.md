@@ -34,7 +34,7 @@ Here begins the fun part, all you have to do is to fire at your adversary's flee
 Successful shots will be marked in red.  
 If all of your opponent's ships has been sunk, you will see the appropriate message, as below:  
   
-![](gameUnderwayScreen.png)  
+![](youWonScreen.png)  
   
   
 
