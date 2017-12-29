@@ -20,7 +20,9 @@ It is not compulsory to deploy all of your ships but without a shadow of a doubt
 Please bear in mind that you are not allowed to place your ships on fields directly adjacent to those already taken by a different one.  
 Such fields will be marked in grey as presented below:  
   
- ![](adjacentFieldsBanned.png) 
+ ![](adjacentFieldsBanned.png)  
+  
+
 
 
 
