@@ -64,6 +64,8 @@ java -jar ./server/target/server*.jar &
 
 #!/bin/bash
 
+**reports.sh** 
+
 echo "Numbers for Boss"
 
 echo 'Number of tests:'
