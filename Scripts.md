@@ -18,15 +18,13 @@ echo repo cloned
 
 cd $DIR  
 
-show estimates + reports  
+
 scripts/reports.sh  
 
 **launchGame.sh**
 
-#!/bin/bash
-
-This script launches the server and both of the clients  
-The script automatically adjusts to the downloaded jar file version  
+#!/bin/bash  
+ 
 
 set -e  
 cd ..  
@@ -45,7 +43,7 @@ echo "Second client launched"
 #!/usr/bin/env bash  
   
   
-This script launches the client    
+  
 
 cd ..  
 java -jar ./client/target/client*.jar &  
@@ -56,7 +54,6 @@ java -jar ./client/target/client*.jar &
   
 #!/usr/bin/env bash
 
-This script launches the server
 
 cd ..
 java -jar ./server/target/server*.jar &  
@@ -65,9 +62,7 @@ java -jar ./server/target/server*.jar &
 **reports.sh**  
   
  
-#!/bin/bash  
-  
-  
+#!/bin/bash    
   
 echo "Numbers for Boss"  
 
