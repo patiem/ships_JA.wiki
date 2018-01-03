@@ -1,6 +1,5 @@
- 
-**cloneRepo.sh**  
-
+ **cloneRepo.sh**    
+  
 #!/bin/bash  
 
 if [[ $# -eq 0 ]] ; then  
