@@ -57,7 +57,7 @@ java -jar ./client/target/client*.jar &
   
 #!/usr/bin/env bash
 
-# This script launches the server
+This script launches the server
 
 cd ..
 java -jar ./server/target/server*.jar &  
