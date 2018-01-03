@@ -20,7 +20,7 @@ echo repo cloned
 
 cd $DIR  
 
-# show estimates + reports  
+show estimates + reports  
 scripts/reports.sh  
 
 **launchGame.sh**
