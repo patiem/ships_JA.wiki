@@ -27,8 +27,8 @@ scripts/reports.sh
 
 #!/bin/bash
 
-# This script launches the server and both of the clients  
-# The script automatically adjusts to the downloaded jar file version  
+This script launches the server and both of the clients  
+The script automatically adjusts to the downloaded jar file version  
 
 set -e  
 cd ..  
