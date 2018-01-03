@@ -41,7 +41,7 @@ echo "Launching the 2nd client"
 sh launchClient.sh  
 echo "Second client launched"  
   
-**launchGame.sh**  
+**launchGame.sh**    
 #!/usr/bin/env bash  
   
   
