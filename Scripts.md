@@ -50,3 +50,14 @@ This script launches the client
 
 cd ..  
 java -jar ./client/target/client*.jar &  
+  
+  
+**launchServer.sh**  
+  
+  
+#!/usr/bin/env bash
+
+# This script launches the server
+
+cd ..
+java -jar ./server/target/server*.jar &  
