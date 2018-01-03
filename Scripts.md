@@ -41,8 +41,10 @@ echo "Launching the 2nd client"
 sh launchClient.sh  
 echo "Second client launched"  
   
-**launchClient.sh**      
+**launchClient.sh**  
+      
 #!/usr/bin/env bash  
+  
   
 This script launches the client    
 
