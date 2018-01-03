@@ -1,5 +1,4 @@
-***Scripts***    
-
+ 
 **cloneRepo.sh**  
 
 #!/bin/bash  
