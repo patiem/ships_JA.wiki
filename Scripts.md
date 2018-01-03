@@ -40,3 +40,13 @@ sh launchClient.sh
 echo "Launching the 2nd client"  
 sh launchClient.sh  
 echo "Second client launched"  
+  
+**launchGame.sh**  
+#!/usr/bin/env bash  
+  
+  
+This script launches the client  
+
+
+cd ..
+java -jar ./client/target/client*.jar &
