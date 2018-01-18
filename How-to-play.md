@@ -28,6 +28,8 @@ Once the game has been started, you will see the following board:
   
 Here begins the fun part, all you have to do is  fire at your adversary's fleet.  
 Successful shots will be marked in red.  
+When a ship is sunk its masts go red and the adjacent fields go blue as no other ship is  placed there.
+On the right-hand side you can see the current state of your fleet with the hit masts marked in dark red.
 If all of your opponent's ships have been sunk, you will see the appropriate message, as below:  
   
 ![](youWonScreen.png)  
