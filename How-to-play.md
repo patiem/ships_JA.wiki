@@ -11,7 +11,7 @@ Next, the following screen will appear:
    
   
 This allows you to deploy your fleet on the board.  
-It is not compulsory to deploy all of your ships but without a shadow of a doubt it increases your chances of winning. Please bear in mind that you need to deploy at least one one-mast ship.  
+It is not compulsory to deploy all of your ships but without a shadow of a doubt it increases your chances of winning. Please bear in mind that you have to deploy at least one ship.  
   
 You are not allowed to place your ships on fields directly adjacent to those already taken by a different one.  
 Such fields will be marked in grey as presented below:  
