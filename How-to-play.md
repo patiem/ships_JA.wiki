@@ -1,3 +1,8 @@
+In order to launch the game please clone the repository using the 'git clone' command.  
+Next, go to the 'scripts' folder and type '/.launchServer.sh' in order to starte the server.  
+To start the client please type './launchClient.sh' + IP of the server.  
+If you wish to launch the server and both of the clients on the same machine please type   './launchGameOnOneComputer.sh'  
+
 Upon launching the game starting script, you will see the below screen:
   
 
