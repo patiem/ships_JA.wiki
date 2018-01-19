@@ -1,11 +1,11 @@
 In order to launch the game please clone this repository using the 'git clone' command.  
 Next, go to the 'scripts' folder and type '/.launchServer.sh' in order to start the server.  
     
-To start the client please type './launchClient.sh' + IP of the server.  
+To launch the client please type './launchClient.sh' + IP of the server.  
    
 If you wish to launch the server and both of the clients on the same machine please type   './launchGameOnOneComputer.sh'  
   
-If you wish to change the display language for Polish, please modify the 'languageVersion' parameter in 'config.properties' as follows: 'languageVersion=Polish' and then run the appropriate script.  
+If you wish to change the display language for Polish (default language is English), please modify the 'languageVersion' parameter in 'config.properties' as follows: 'languageVersion=Polish' and then run the appropriate script.  
 
    
 
