@@ -1,4 +1,4 @@
-In order to launch the game please clone the repository using the 'git clone' command.  
+In order to launch the game please clone this repository using the 'git clone' command.  
 Next, go to the 'scripts' folder and type '/.launchServer.sh' in order to starte the server.  
     
 To start the client please type './launchClient.sh' + IP of the server.  
