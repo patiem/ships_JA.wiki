@@ -1,4 +1,4 @@
- #In order to clone this repo please use the below script:  
+ ***In order to clone this repo please use the below script:***  
 
 **cloneRepo.sh**    
   
