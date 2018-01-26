@@ -17,7 +17,7 @@ Utils - provides tools used by both the client and the server e.g. JSON parser
         
 It uses Socket objects as a representation of connection endpoints.  
 The game's server hinges on the single-thread architecture.  
-Once started, server starts listening on a fixed port number (5000 per default).  
+Once started, the server starts listening on the provided port.
 When a player initiates a connection, it is automatically added to the player queue which is responsible for switching active players.  
 Players are allowed to deploy their ships by dragging the squares to the desired fields.
 JSON format is used for sending data on the selected fleet from GUI to server. 
