@@ -10,15 +10,18 @@ Upon launching the game starting script, you will see the below screen:
   
 ![](nameScreen.png)  
   
-Please provide your name and then click 'Connect'.  
-Next, the following screen will appear:  
+   
+   
+
+Please provide your name and then click 'Next'.  
+Then, the following screen will appear:  
   
   
 ![](fleetInputScreen.png ) 
    
   
 This allows you to deploy your fleet on the board.  
-It is not compulsory to deploy all of your ships but without a shadow of a doubt it increases your chances of winning. Please bear in mind that you have to deploy at least one ship.  
+Please bear in mind that you have to deploy all of the available ships.
   
 You are not allowed to place your ships on fields directly adjacent to those already taken by a different one.  
 Such fields will be marked in grey as presented below:  
@@ -26,9 +29,9 @@ Such fields will be marked in grey as presented below:
  ![](dragFleet.png)  
   
 
-When you are done deploying your fleet, please click the 'Play' button to start the game.  
+When you finish deploying your fleet, please click the 'Play' button to start the game.  
 However, before you start firing at you opponent's fleet, you will need to wait for him/her to do the same.
-Once the game has been started, you will see the following board: 
+
 
 ![](waitForSecondPlayer.png)  
   
@@ -36,7 +39,7 @@ Once the game has been started, you will see the following board:
 
   
   
-Here begins the fun part, all you have to do is  fire at your adversary's fleet.  
+Once your opponent has joined the game, the fun part begins. All you have to do is fire at your adversary's fleet.  
 Successful shots will be marked in red as presented below:  
   
   
@@ -54,7 +57,9 @@ When a ship is sunk its masts go red and the adjacent fields go blue as no other
   
   
   
-![](SunkShip.png)
+![](SunkShip.png)  
+  
+
 
 On the right-hand side you can see the current state of your fleet with the hit masts marked in dark red.
 If all of your opponent's ships have been sunk, you will see the appropriate message, as below:  
