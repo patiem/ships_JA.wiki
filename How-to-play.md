@@ -3,7 +3,7 @@ Next, go to the 'scripts' folder and type '/.launchServer.sh' in order to start 
     
 To launch the client please type './launchClient.sh' + IP of the server.  
    
-If you wish to change the display language and/or the output channel  (default language is English, default output channel is the graphical one), please launch the 'setupClientConfig.sh' script and provide the first parameter for the language and the second for the desired output channel e.g './setupClientConfig.sh Polish file'. The same goes for the 'setupServerConfig.sh' script.
+If you wish to change the display language and/or the output channel  (default language is English, default output channel is the graphical one) provide the first parameter for the language and the second for the desired output channel e.g './launchClient.sh Polish file'. The same goes for the 'setupServerConfig.sh' script.
 Please bear in mind that you are not supposed to modify the configuration in any other way than with the scripts. Otherwise unexpected application behaviour might occur.
    
 Upon launching the game starting script, you will see the below screen:
