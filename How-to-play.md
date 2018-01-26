@@ -21,6 +21,7 @@ For example: *./1_setupClientAndServer.sh file English*
 ### If you want to start the server alongside both of the clients on the same machine:
 
 1. Refer to *"If you want start server and one client on your computer"*
+2. Refer go to *"If you want start only client on your computer"*
 
    
 Upon launching the game , you will see the below screen:
