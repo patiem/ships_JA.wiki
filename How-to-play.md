@@ -30,7 +30,7 @@ When you are done deploying your fleet, please click the 'Play' button to start 
 However, before you start firing at you opponent's fleet, you will need to wait for him/her to do the same.
 Once the game has been started, you will see the following board: 
 
-![](gameUnderwayScreen.png)  
+![](waitForSecondPlayer.png)  
   
   
 Here begins the fun part, all you have to do is  fire at your adversary's fleet.  
