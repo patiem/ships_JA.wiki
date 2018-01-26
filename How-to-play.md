@@ -1,10 +1,27 @@
-In order to launch the game please clone this repository using the 'git clone' command.  
-Next, go to the 'scripts' folder and type '/.launchServer.sh' in order to start the server.  
-    
-To launch the client please type './launchClient.sh' + IP of the server.  
-   
-If you wish to change the display language and/or the output channel  (default language is English, default output channel is the graphical one) provide the first parameter for the language and the second for the desired output channel e.g './launchClient.sh Polish file'. The same goes for the 'setupServerConfig.sh' script.
-Please bear in mind that you are not supposed to modify the configuration in any other way than with the scripts. Otherwise unexpected application behaviour might occur.
+In order to launch the game, please download the cloneRepo.sh script.
+Launch this script providing as argument the folder name where you wish the project to be placed.
+Once cloning is finished, navigate to the provided folder.
+All the remaining scripts are supposed to be launched while in the '/scripts' folder of the cloned project.
+
+### If you wish to start only the server:
+1. Run script 0_launchServer.sh . 
+2. If you want to have the transcript saved in a file, run the above script with the argument 'file'. 
+For the graphical transcript option  the argument is 'graphical'.
+
+### If you wish to only start the client:
+1. Run script 0_launchClient.sh with the server IP address as the first argument (or 'localhost' for localhost). 
+2. In order to change the language (default is English) provide 'Polish' as the second argument.
+
+### If you want to start the server together with one of the clients:
+
+1. Run 1_setupClientAndServer.sh script to launch the server and one client on the same machine.
+If you wish to change the default arguments run the aforementioned script with the following arguments: 'file' or 'graphical' and 'Polish' or 'English'.
+For example: *./1_setupClientAndServer.sh file English*
+
+### If you want to start the server alongside both of the clients on the same machine:
+
+1. Refer to *"If you want start server and one client on your computer"*
+
    
 Upon launching the game , you will see the below screen:
   
