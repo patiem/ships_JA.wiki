@@ -40,14 +40,14 @@ Here begins the fun part, all you have to do is  fire at your adversary's fleet.
 Successful shots will be marked in red as presented below:  
   
   
-![](MissedShot.png)  
-  
+
+  ![](HitShot.png)
   
   
 When you miss, the field you fired at goes blue:  
   
   
-![](HitShot.png)
+![](MissedShot.png)  
   
  
 When a ship is sunk its masts go red and the adjacent fields go blue as no other ship is  placed there.
