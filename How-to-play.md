@@ -50,7 +50,12 @@ When you miss, the field you fired at goes blue:
 ![](MissedShot.png)  
   
  
-When a ship is sunk its masts go red and the adjacent fields go blue as no other ship is  placed there.
+When a ship is sunk its masts go red and the adjacent fields go blue as no other ship is placed there.  
+  
+  
+  
+![](SunkShip.png)
+
 On the right-hand side you can see the current state of your fleet with the hit masts marked in dark red.
 If all of your opponent's ships have been sunk, you will see the appropriate message, as below:  
   
