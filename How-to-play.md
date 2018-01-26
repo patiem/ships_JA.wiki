@@ -6,7 +6,7 @@ To launch the client please type './launchClient.sh' + IP of the server.
 If you wish to change the display language and/or the output channel  (default language is English, default output channel is the graphical one) provide the first parameter for the language and the second for the desired output channel e.g './launchClient.sh Polish file'. The same goes for the 'setupServerConfig.sh' script.
 Please bear in mind that you are not supposed to modify the configuration in any other way than with the scripts. Otherwise unexpected application behaviour might occur.
    
-Upon launching the game starting script, you will see the below screen:
+Upon launching the game , you will see the below screen:
   
 ![](nameScreen.png)  
   
@@ -62,7 +62,7 @@ When a ship is sunk its masts go red and the adjacent fields go blue as no other
 
 
 On the right-hand side you can see the current state of your fleet with the hit masts marked in dark red.
-If all of your opponent's ships have been sunk, you will see the appropriate message, as below:  
+If all of your opponent's ships have been destroyed, you will see the appropriate message, as below:  
   
 ![](youWonScreen.png)  
   
