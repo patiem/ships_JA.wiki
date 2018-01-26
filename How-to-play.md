@@ -41,6 +41,14 @@ If all of your opponent's ships have been sunk, you will see the appropriate mes
   
 ![](youWonScreen.png)  
   
+  
+The other player will see the below screen:  
+  
+  
+![](Lost.png)  
+  
+
+  
 Enjoy the game !
   
   
